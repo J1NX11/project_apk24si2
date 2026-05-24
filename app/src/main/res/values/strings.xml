@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">apk24si2</string>
+
+    <string name="user_initials">MH</string>
+    <string name="user_name">Thedy Ruslie</string>
+    <string name="user_status">Mahasiswa Aktif</string>
+    <string name="info_title">Informasi Mahasiswa</string>
+    <string name="label_nim">NIM</string>
+    <string name="value_nim">03081240018</string>
+    <string name="label_fakultas">Fakultas</string>
+    <string name="value_fakultas">FADAS</string>
+    <string name="label_prodi">Program Studi</string>
+    <string name="value_prodi">Sistem Informasi</string>
+    <string name="label_konsentrasi">Konsentrasi</string>
+    <string name="value_konsentrasi">IOT(Internet Of Things)</string>
+    <string name="footer_text">Aplikasi Profil Mahasiswa © 2025</string>
+</resources>
